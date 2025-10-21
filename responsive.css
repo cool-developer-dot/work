@@ -1,0 +1,122 @@
+/* ============================================
+   Responsive Breakpoints
+   Following project spacing rules
+   ============================================ */
+
+/* Desktop Large (≥ 1270px) */
+@media (min-width: 1270px) {
+    .sec-full-gallery {
+        padding: 70px 0;
+    }
+}
+
+/* Desktop Medium (≥ 1024px and < 1270px) */
+@media (min-width: 1024px) and (max-width: 1269px) {
+    .sec-full-gallery {
+        padding: 50px 0;
+    }
+    
+    .sfg-content h2 {
+        font-size: 38px;
+    }
+    
+    .sfg-content {
+        gap: 50px;
+    }
+}
+
+/* Tablet (≥ 768px and < 1024px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .sec-full-gallery {
+        padding: 40px 0;
+    }
+    
+    .sfg-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+    
+    .sfg-content h2 {
+        font-size: 36px;
+    }
+    
+    .sfg-content h2::after {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .shoe-display {
+        max-width: 500px;
+        height: 400px;
+        margin: 0 auto;
+    }
+}
+
+/* Mobile (≤ 768px) */
+@media (max-width: 767px) {
+    .sec-full-gallery {
+        padding: 30px 0;
+    }
+    
+    .container {
+        padding: 0 15px;
+    }
+    
+    .sfg-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+    
+    .sfg-content h2 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+    
+    .sfg-content h2::after {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .gallery-text p {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+    
+    .shoe-display {
+        max-width: 100%;
+        height: 350px;
+        margin: 0 auto;
+    }
+    
+    .shoe-img-1 {
+        width: 90%;
+        left: 5%;
+    }
+    
+    .shoe-img-2 {
+        width: 90%;
+        right: 5%;
+    }
+}
+
+/* Mobile Small (≤ 480px) */
+@media (max-width: 480px) {
+    .sfg-content h2 {
+        font-size: 24px;
+    }
+    
+    .gallery-text p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+    
+    .shoe-display {
+        height: 300px;
+    }
+    
+    .learn-more {
+        font-size: 13px;
+    }
+}
